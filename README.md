@@ -91,3 +91,8 @@ Sample Output
   "recommendedRoute": "Fast-track",
   "reasoning": "Estimated damage is below $25,000 and all mandatory fields are present."
 }
+
+SCREEN SHOTS OF UI
+<img width="1906" height="502" alt="image" src="https://github.com/user-attachments/assets/0969bca4-25b5-4dde-91bd-8d6937c9c8ad" />
+
+<img width="1808" height="768" alt="image" src="https://github.com/user-attachments/assets/f29270ae-570d-4d70-ad3e-b107cd114ddb" />
